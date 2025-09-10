@@ -1,0 +1,28 @@
+body {
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+body header {
+  background: lightcoral;
+  padding: 15px;
+  text-align: center;
+}
+body .card {
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  padding: 15px;
+  margin: 10px 0;
+  background: #f9f9f9;
+}
+body .card h2 {
+  font-size: 18px;
+  color: lightcoral;
+}
+body .card p {
+  font-size: 14px;
+}
+body footer {
+  background: #eee;
+  text-align: center;
+  padding: 15px;
+}

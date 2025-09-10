@@ -1,0 +1,44 @@
+// Variables
+$primary-color: lightcoral;
+$text-color: #333;
+$padding: 15px;
+
+// Mixin
+@mixin card-style {
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  padding: $padding;
+  margin: 10px 0;
+}
+
+// Nesting
+body {
+  font-family: Arial, sans-serif;
+  color: $text-color;
+
+  header {
+    background: $primary-color;
+    padding: $padding;
+    text-align: center;
+  }
+
+  .card {
+    @include card-style;
+    background: #f9f9f9;
+
+    h2 {
+      font-size: 18px;
+      color: $primary-color;
+    }
+
+    p {
+      font-size: 14px;
+    }
+  }
+
+  footer {
+    background: #eee;
+    text-align: center;
+    padding: $padding;
+  }
+}
